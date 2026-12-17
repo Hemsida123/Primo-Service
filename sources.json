@@ -1,0 +1,74 @@
+{
+  "domain": "https://www.primoservice.se",
+  "retrieved": "2026-12-17",
+  "assets": [
+    {
+      "url": "https://images.pexels.com/photos/5652626/pexels-photo-5652626.jpeg?auto=compress&cs=tinysrgb&w=2000",
+      "role": "hero",
+      "alt": "Illustrationsbild från Primo Services webbplats",
+      "file": "00-hero.webp",
+      "key": "primoservice"
+    },
+    {
+      "url": "https://images.pexels.com/photos/31435403/pexels-photo-31435403.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "role": "photo",
+      "alt": "Illustrationsbild från Primo Services webbplats",
+      "file": "01-photo.webp",
+      "key": "primoservice"
+    },
+    {
+      "url": "https://images.pexels.com/photos/8488061/pexels-photo-8488061.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "role": "photo",
+      "alt": "Illustrationsbild från Primo Services webbplats",
+      "file": "02-photo.webp",
+      "key": "primoservice"
+    },
+    {
+      "url": "https://images.pexels.com/photos/12087398/pexels-photo-12087398.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "role": "photo",
+      "alt": "Illustrationsbild från Primo Services webbplats",
+      "file": "03-photo.webp",
+      "key": "primoservice"
+    },
+    {
+      "url": "https://images.pexels.com/photos/6196692/pexels-photo-6196692.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "role": "photo",
+      "alt": "Illustrationsbild från Primo Services webbplats",
+      "file": "04-photo.webp",
+      "key": "primoservice"
+    },
+    {
+      "url": "https://images.pexels.com/photos/5025512/pexels-photo-5025512.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "role": "photo",
+      "alt": "Illustrationsbild från Primo Services webbplats",
+      "file": "05-photo.webp",
+      "key": "primoservice"
+    },
+    {
+      "url": "https://images.pexels.com/photos/6169010/pexels-photo-6169010.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "role": "photo",
+      "alt": "Illustrationsbild från Primo Services webbplats",
+      "file": "06-photo.webp",
+      "key": "primoservice"
+    },
+    {
+      "url": "https://images.pexels.com/photos/5652626/pexels-photo-5652626.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "role": "photo",
+      "alt": "Illustrationsbild från Primo Services webbplats",
+      "file": "07-photo.webp",
+      "key": "primoservice"
+    },
+    {
+      "url": "https://images.pexels.com/photos/5025659/pexels-photo-5025659.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "role": "photo",
+      "alt": "Illustrationsbild från Primo Services webbplats",
+      "file": "08-photo.webp",
+      "key": "primoservice"
+    }
+  ],
+  "rating": null,
+  "trustpilot": null,
+  "reco": null,
+  "quotes_source": null,
+  "video": null
+}
